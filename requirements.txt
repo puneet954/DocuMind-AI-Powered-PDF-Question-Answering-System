@@ -1,0 +1,13 @@
+streamlit
+langchain-community
+langchain-text-splitters
+langchain-huggingface
+sentence-transformers
+faiss-cpu
+langchain-openai
+python-dotenv
+pypdf
+fastapi
+uvicorn[standard]
+python-multipart
+langchain-groq
